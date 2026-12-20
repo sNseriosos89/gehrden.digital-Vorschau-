@@ -12,6 +12,8 @@
   <title>Webdesign Gehrden Hannover · Websites zur Miete ab 0 € | Gehrden Digital</title>
   <meta name="description" content="Webdesign aus Gehrden für Betriebe in Hannover und der Region: Ihre Website zur Miete für 0 € Einrichtung und 79 € im Monat, Wartung inklusive. Persönlich, ehrlich, aus der Nachbarschaft.">
   <meta name="theme-color" content="#07090f">
+  <link rel="preload" href="fonts/space-grotesk.woff" as="font" type="font/woff">
+  <link rel="preload" href="fonts/inter.woff" as="font" type="font/woff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
@@ -137,10 +139,13 @@
               </div>
             </div>
 
-            <span class="ba-label ba-label-l">Vorher</span>
-            <span class="ba-label ba-label-r">Nachher</span>
             <div class="ba-divider" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
             <input class="ba-range" id="ba-range" type="range" min="0" max="100" step="1" value="50" aria-label="Vorher-Nachher-Vergleich: Anteil der alten Seite" aria-valuetext="50 % Vorher">
+          </div>
+          <div class="ba-foot" aria-hidden="true">
+            <span class="ba-label ba-label-l">Vorher · schlicht</span>
+            <span class="ba-foot-mid">← Regler ziehen →</span>
+            <span class="ba-label ba-label-r">Nachher · ausgebaut</span>
           </div>
         </div>
         <p class="ba-note">Beispiel-Mockups eines erfundenen Friseursalons – keine echten Betriebe.</p>
@@ -286,118 +291,171 @@
         </div>
 
         <div class="examples">
+          <!-- BEISPIEL 1: FRISEUR – Heller Editorial-/Boutique-Stil -->
           <figure class="example reveal">
-            <div class="phone" role="img" aria-label="Beispiel-Entwurf einer modernen Website für den Friseursalon Schnittwerk, Handy-Ansicht">
-              <div class="xm xm-f">
-                <div class="xm-status"><span>9:41</span><span>●●●</span></div>
-                <div class="xm-nav"><span class="xm-logo"><i></i>Schnittwerk</span><span class="xm-burger"><b></b><b></b></span></div>
-                <div class="xm-hero">
-                  <span class="xm-kick">Friseur · Musterstadt</span>
-                  <span class="xm-h">Ihr Look.<br><em>Mit Zeit für Sie.</em></span>
-                  <span class="xm-p">Schnitt, Farbe und Pflege – persönlich beraten, in ruhiger Atmosphäre.</span>
-                  <span class="xm-btn">Termin anfragen</span>
-                  <span class="xm-trust"><span class="xm-stars">★★★★★</span> <b>4,9</b> · 128 Bewertungen <i>Muster</i></span>
+            <div class="ex-frame" role="img" aria-label="Beispiel-Entwurf im hellen Editorial-Stil für den Friseursalon Schnittwerk">
+              <div class="ex-salon">
+                <div class="es-top">
+                  <span class="es-navlink">Leistungen</span>
+                  <span class="es-brand">SCHNITTWERK<small>COIFFURE · MUSTERSTADT</small></span>
+                  <span class="es-navlink">Kontakt</span>
                 </div>
-                <div class="xm-visual xm-visual-f">
-                  <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" focusable="false">
-                    <defs><linearGradient id="xf1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d9cf"/><stop offset="1" stop-color="#c98f86"/></linearGradient></defs>
-                    <rect width="300" height="150" fill="url(#xf1)"/>
-                    <circle cx="240" cy="30" r="46" fill="#fff" opacity=".28"/>
-                    <path d="M118 150c0-20 6-36 14-46c-14-8-22-26-22-48c0-36 16-52 40-52s40 16 40 52c0 22-8 40-22 48c8 10 14 26 14 46z" fill="#23263a"/>
-                    <path d="M114 62c4-30 18-44 36-44 14 0 26 10 32 30-16-8-34-6-48 2c-7 4-13 9-20 12z" fill="#161826"/>
-                  </svg>
-                  <span class="xm-chip">Heute bis 18:30 Uhr geöffnet</span>
+                <div class="es-hero">
+                  <div class="es-lookbook">
+                    <svg viewBox="0 0 180 230" preserveAspectRatio="xMidYMid slice" focusable="false">
+                      <defs>
+                        <linearGradient id="esBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2dfd0"/><stop offset="1" stop-color="#d5a992"/></linearGradient>
+                        <linearGradient id="esHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2a24"/><stop offset="1" stop-color="#1d1411"/></linearGradient>
+                      </defs>
+                      <rect width="180" height="230" fill="url(#esBg)"/>
+                      <path d="M22 230V96a68 68 0 0 1 136 0v134" fill="none" stroke="#fff7ef" stroke-width="2" opacity=".7"/>
+                      <circle cx="136" cy="54" r="30" fill="#fff7ef" opacity=".32"/>
+                      <path d="M52 132c0-46 16-74 39-74s39 28 39 74c0 28-6 48-13 61H65c-8-14-13-34-13-61z" fill="url(#esHair)"/>
+                      <path d="M58 118c7-30 19-48 34-48 13 0 24 11 30 31-15-8-31-5-45 4-7 4-13 9-19 13z" fill="#291c18"/>
+                      <path d="M56 196c8 16 14 25 20 34h52c-9-16-18-26-31-34z" fill="#faf3ea" opacity=".92"/>
+                      <path d="M26 194c14-12 22-26 24-44M36 184c-8-6-13-12-16-20" stroke="#8a5a48" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".55"/>
+                    </svg>
+                    <span class="es-season">Lookbook · 2026</span>
+                  </div>
+                  <div class="es-claim">
+                    <span class="es-eyebrow">Boutique-Salon</span>
+                    <span class="es-h">Zeit für<br><em>deinen Look.</em></span>
+                    <span class="es-p">Präzise Schnitte, sanfte Farben und ehrliche Beratung in ruhiger Atmosphäre.</span>
+                    <span class="es-btn">Termin buchen</span>
+                  </div>
                 </div>
-                <div class="xm-sec">Leistungen &amp; Preise</div>
-                <div class="xm-list">
-                  <span><b>Damenschnitt &amp; Föhnen</b><em>ab 42 €</em></span>
-                  <span><b>Herrenschnitt</b><em>ab 25 €</em></span>
-                  <span><b>Balayage &amp; Glossing</b><em>ab 89 €</em></span>
-                                  </div>
-                <div class="xm-info"><span><small>Öffnungszeiten</small>Di–Fr 9–18:30<br>Sa 8:30–14</span><span><small>Adresse</small>Musterstraße 12, Musterstadt</span></div>
-                <div class="xm-cta-bar">Termin anfragen</div>
+                <div class="es-menu">
+                  <div class="es-menu-head">
+                    <span>Ausgewählte Leistungen</span>
+                    <em>Preise inkl. Beratung</em>
+                  </div>
+                  <div class="es-row"><b>Damenhaarschnitt</b><i></i><span>42 €</span></div>
+                  <div class="es-row"><b>Balayage &amp; Glossing</b><i></i><span>ab 115 €</span></div>
+                  <div class="es-row"><b>Herrenschnitt</b><i></i><span>28 €</span></div>
+                  <div class="es-row"><b>Pflege &amp; Kopfmassage</b><i></i><span>19 €</span></div>
+                </div>
+                <div class="es-foot">
+                  <span>Di–Fr 9–18:30 · Sa 8:30–14</span>
+                  <span class="es-rate"><b class="es-stars">★★★★★</b> 4,9 <em>Muster</em></span>
+                </div>
               </div>
             </div>
-            <figcaption><span class="tag">Beispiel-Entwurf</span> Friseur · Salon Schnittwerk</figcaption>
+            <figcaption><span class="tag">Editorial-Stil</span> Friseur · Salon Schnittwerk</figcaption>
           </figure>
 
+          <!-- BEISPIEL 2: RESTAURANT – Dunkler Abend-/Bistro-Stil -->
           <figure class="example reveal" style="--d:.1s">
-            <div class="phone" role="img" aria-label="Beispiel-Entwurf einer modernen Website für die Trattoria Da Marco, Handy-Ansicht">
-              <div class="xm xm-r">
-                <div class="xm-status"><span>9:41</span><span>●●●</span></div>
-                <div class="xm-nav"><span class="xm-logo"><i></i>Da Marco</span><span class="xm-burger"><b></b><b></b></span></div>
-                <div class="xm-hero">
-                  <span class="xm-kick">Trattoria · Italienische Küche</span>
-                  <span class="xm-h">Wie bei<br><em>der Nonna.</em></span>
-                  <span class="xm-p">Hausgemachte Pasta, Pizza aus dem Steinofen und Weine aus kleinen Familienbetrieben.</span>
-                  <span class="xm-btn">Tisch reservieren</span>
-                  <span class="xm-trust"><span class="xm-stars">★★★★★</span> <b>4,8</b> · 214 Bewertungen <i>Muster</i></span>
+            <div class="ex-frame" role="img" aria-label="Beispiel-Entwurf im dunklen Abend- und Bistro-Stil für die Trattoria Da Marco">
+              <div class="ex-bistro">
+                <div class="eb-hero">
+                  <div class="eb-emblem" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" focusable="false">
+                      <circle cx="32" cy="32" r="29" fill="none" stroke="#d8a85a" stroke-width="1.4" opacity=".85"/>
+                      <circle cx="32" cy="32" r="24" fill="none" stroke="#d8a85a" stroke-width=".8" stroke-dasharray="2 3" opacity=".55"/>
+                      <text x="32" y="37" text-anchor="middle" fill="#f3e6cf" font-family="Georgia, serif" font-size="16" font-style="italic" letter-spacing="1">DM</text>
+                    </svg>
+                  </div>
+                  <span class="eb-sub">Seit 2014 · Frisch aus dem Steinofen</span>
+                  <span class="eb-h">Trattoria Da Marco</span>
+                  <span class="eb-lead">Italienische Abendküche, handgerollte Pasta &amp; ausgewählte Weine.</span>
+                  <div class="eb-resbar">
+                    <span class="eb-field"><small>Datum</small><b>Heute · 19:30</b></span>
+                    <span class="eb-field eb-field-sm"><small>Gäste</small><b>2 Pers.</b></span>
+                    <span class="eb-resbtn">Tisch sichern</span>
+                  </div>
                 </div>
-                <div class="xm-visual xm-visual-r">
-                  <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" focusable="false">
-                    <rect width="300" height="150" fill="#f1e6d2"/>
-                    <ellipse cx="150" cy="80" rx="92" ry="62" fill="#fff" stroke="#e2d3b8" stroke-width="4"/>
-                    <ellipse cx="150" cy="80" rx="68" ry="45" fill="#f7efe0"/>
-                    <path d="M100 80c10-26 90-26 100 0c-6 24-94 24-100 0z" fill="#e8b04a"/>
-                    <path d="M112 74c14-14 62-14 76 0" stroke="#c8452d" stroke-width="6" fill="none" stroke-linecap="round"/>
-                    <circle cx="135" cy="86" r="6" fill="#b8332a"/><circle cx="166" cy="90" r="6" fill="#b8332a"/>
-                    <path d="M140 70c6-8 14-8 20 0" stroke="#3f7d3a" stroke-width="5" fill="none" stroke-linecap="round"/>
-                    <path d="M262 20v60M256 20v18M268 20v18" stroke="#8a7a64" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M36 22v58" stroke="#8a7a64" stroke-width="3" stroke-linecap="round"/>
-                  </svg>
-                  <span class="xm-chip">Heute 17:30–23 Uhr · Küche bis 22 Uhr</span>
+                <div class="eb-panel">
+                  <div class="eb-dishes">
+                    <span class="eb-kicker">Empfehlungen heute</span>
+                    <div class="eb-dish">
+                      <div class="eb-dish-top"><b>Tagliatelle al Tartufo</b><span>16,50 €</span></div>
+                      <em>Hausgemacht, schwarzer Trüffel &amp; Salbeibutter</em>
+                    </div>
+                    <div class="eb-dish">
+                      <div class="eb-dish-top"><b>Pizza Diavola</b><span>12,90 €</span></div>
+                      <em>Steinofen, San-Marzano-Tomaten, Salami Piccante</em>
+                    </div>
+                    <div class="eb-dish">
+                      <div class="eb-dish-top"><b>Tiramisu della Casa</b><span>6,90 €</span></div>
+                      <em>Mit Espresso, Mascarpone &amp; dunklem Kakao</em>
+                    </div>
+                  </div>
+                  <div class="eb-info">
+                    <div class="eb-info-blk">
+                      <small>Öffnungszeiten</small>
+                      <b>Di–So 17:30–23 Uhr</b>
+                      <em>Küche bis 22 Uhr</em>
+                    </div>
+                    <div class="eb-info-blk">
+                      <small>Adresse</small>
+                      <b>Marktplatz 3</b>
+                      <em>12345 Musterstadt</em>
+                    </div>
+                    <div class="eb-info-rate">
+                      <span class="eb-stars">★★★★★</span>
+                      <b>4,8</b>
+                      <em>214 Bew. · Muster</em>
+                    </div>
+                  </div>
                 </div>
-                <div class="xm-sec">Empfehlungen der Küche</div>
-                <div class="xm-list">
-                  <span><b>Tagliatelle al Tartufo</b><em>16,50 €</em></span>
-                  <span><b>Pizza Margherita DOP</b><em>10,90 €</em></span>
-                  <span><b>Saltimbocca alla Romana</b><em>19,80 €</em></span>
-                                  </div>
-                <div class="xm-info"><span><small>Öffnungszeiten</small>Di–So 17:30–23<br>Mittag Fr–So</span><span><small>Adresse</small>Marktplatz 3, Musterstadt</span></div>
-                <div class="xm-cta-bar">Tisch reservieren</div>
               </div>
             </div>
-            <figcaption><span class="tag">Beispiel-Entwurf</span> Restaurant · Trattoria Da Marco</figcaption>
+            <figcaption><span class="tag">Abend-Bistro</span> Restaurant · Trattoria Da Marco</figcaption>
           </figure>
 
+          <!-- BEISPIEL 3: ELEKTRONIK-LADEN – Moderner Tech-Shop / Bento-Grid-Stil -->
           <figure class="example reveal" style="--d:.2s">
-            <div class="phone" role="img" aria-label="Beispiel-Entwurf einer modernen Website für den Elektronik-Laden TechPunkt Elektronik, Handy-Ansicht">
-              <div class="xm xm-e">
-                <div class="xm-status"><span>9:41</span><span>●●●</span></div>
-                <div class="xm-nav"><span class="xm-logo"><i></i>TechPunkt</span><span class="xm-burger"><b></b><b></b></span></div>
-                <div class="xm-hero">
-                  <span class="xm-kick">Elektronik · Verkauf &amp; Reparatur</span>
-                  <span class="xm-h">Technik, die<br><em>wieder läuft.</em></span>
-                  <span class="xm-p">Reparatur von Smartphone, Laptop und TV – dazu ehrliche Beratung beim Kauf.</span>
-                  <span class="xm-btn">Beratung &amp; Reparatur</span>
-                  <span class="xm-trust"><span class="xm-stars">★★★★★</span> <b>4,9</b> · 96 Bewertungen <i>Muster</i></span>
+            <div class="ex-frame" role="img" aria-label="Beispiel-Entwurf im hellen Tech-Shop- und Bento-Grid-Stil für TechPunkt Elektronik">
+              <div class="ex-tech">
+                <div class="et-head">
+                  <span class="et-logo"><i></i>TechPunkt</span>
+                  <span class="et-search"><svg viewBox="0 0 16 16" focusable="false"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Reparatur, Kabel, Zubehör…</span></span>
+                  <span class="et-status"><i></i>Offen</span>
                 </div>
-                <div class="xm-visual xm-visual-e">
-                  <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" focusable="false">
-                    <defs><linearGradient id="xe1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2a4a"/><stop offset="1" stop-color="#0b1226"/></linearGradient></defs>
-                    <rect width="300" height="150" fill="url(#xe1)"/>
-                    <circle cx="250" cy="120" r="60" fill="#2f6df6" opacity=".25"/>
-                    <rect x="58" y="34" width="130" height="84" rx="6" fill="#0f1830" stroke="#5d7fd6" stroke-width="3"/>
-                    <rect x="68" y="43" width="110" height="66" rx="3" fill="#2f6df6" opacity=".55"/>
-                    <path d="M46 122h154l-8 8H54z" fill="#8ea6e6"/>
-                    <rect x="208" y="26" width="44" height="92" rx="9" fill="#0f1830" stroke="#7ee0ff" stroke-width="3"/>
-                    <rect x="214" y="36" width="32" height="70" rx="4" fill="#7ee0ff" opacity=".45"/>
-                    <circle cx="230" cy="112" r="2.5" fill="#cfefff"/>
-                    <path d="M96 60l-12 12 12 12M150 60l12 12-12 12M128 56l-8 32" stroke="#cfefff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                  <span class="xm-chip">Express-Reparatur oft am selben Tag</span>
+                <div class="et-bento">
+                  <div class="et-main">
+                    <span class="et-badge">Express-Werkstatt</span>
+                    <div class="et-illus" aria-hidden="true">
+                      <svg viewBox="0 0 160 86" focusable="false">
+                        <rect x="10" y="10" width="88" height="62" rx="8" fill="#0b1838" stroke="#60a5fa" stroke-width="2"/>
+                        <rect x="18" y="18" width="72" height="46" rx="4" fill="#2563eb" opacity=".45"/>
+                        <path d="M40 34l-10 8 10 8M68 34l10 8-10 8M56 32l-5 20" stroke="#bae6fd" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="110" y="6" width="38" height="72" rx="8" fill="#0b1838" stroke="#38bdf8" stroke-width="2"/>
+                        <rect x="116" y="15" width="26" height="50" rx="3" fill="#38bdf8" opacity=".38"/>
+                        <path d="M129 31l-5 10h6l-4 10" stroke="#e0f2fe" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </div>
+                    <span class="et-main-h">Display- &amp; Akku-Tausch am selben Tag</span>
+                    <span class="et-main-p">Für iPhone, Samsung &amp; Laptop – geprüftes Ersatzteil inklusive.</span>
+                    <div class="et-main-foot">
+                      <span class="et-price"><small>Reparatur</small><b>ab 59 €</b></span>
+                      <span class="et-cta">Reparatur anfragen</span>
+                    </div>
+                  </div>
+                  <div class="et-tile et-tile-cat">
+                    <span class="et-tile-k">Im Laden vorrätig</span>
+                    <span class="et-tile-h">Smartphones &amp; Zubehör</span>
+                    <div class="et-pills">
+                      <span>USB-C Kabel</span>
+                      <span>Schutzhüllen</span>
+                      <span>Ladegeräte</span>
+                      <span>Kopfhörer</span>
+                    </div>
+                  </div>
+                  <div class="et-tile et-tile-store">
+                    <span class="et-tile-k">Vor-Ort-Service</span>
+                    <span class="et-tile-h">Persönliche Beratung vor Ort</span>
+                    <span class="et-tile-meta">Bahnhofstr. 7 · Musterstadt<br>Mo–Fr 9–18:30 · Sa 9–13</span>
+                  </div>
                 </div>
-                <div class="xm-sec">Unsere Leistungen</div>
-                <div class="xm-list">
-                  <span><b>Display-Reparatur Smartphone</b><em>ab 59 €</em></span>
-                  <span><b>Akku-Wechsel</b><em>ab 39 €</em></span>
-                  <span><b>Laptop &amp; PC Service</b><em>ab 29 €</em></span>
-                                  </div>
-                <div class="xm-info"><span><small>Öffnungszeiten</small>Mo–Fr 9–18:30<br>Sa 9–13</span><span><small>Adresse</small>Bahnhofstraße 7, Musterstadt</span></div>
-                <div class="xm-cta-bar">Beratung &amp; Reparatur</div>
+                <div class="et-facts">
+                  <span><b>24h Express</b><em>oft selber Tag</em></span>
+                  <span><b>Festpreis vorher</b><em>transparent</em></span>
+                  <span><b>4,8 ★ Muster</b><em>96 Bewertungen</em></span>
+                </div>
               </div>
             </div>
-            <figcaption><span class="tag">Beispiel-Entwurf</span> Elektronik-Laden · TechPunkt Elektronik</figcaption>
+            <figcaption><span class="tag">Tech Bento-Grid</span> Elektronik-Laden · TechPunkt Elektronik</figcaption>
           </figure>
         </div>
         <p class="credit">Beispiel-Entwürfe mit erfundenen Betrieben. Bewertungen, Preise und Öffnungszeiten sind Muster, Grafiken sind eigene Illustrationen.</p>
